@@ -1,0 +1,13 @@
+{
+  "name": "kartuli-search",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dependency-free Georgian Unicode normalization and local document search",
+  "type": "module",
+  "exports": { ".": { "types": "./src/index.d.ts", "import": "./src/index.js" } },
+  "types": "./src/index.d.ts",
+  "files": ["src", "README.md", "LICENSE"],
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "scripts": { "test": "node --test", "demo": "node examples/demo.js" }
+}
