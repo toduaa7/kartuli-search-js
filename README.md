@@ -53,8 +53,8 @@ Inspired by the Georgian normalization and search used by Gavigot Meti (https://
 
 ## Contributions
 
-Issues and pull requests are welcome once the repository is published. Include a reproducible example and tests for behavior changes, especially changes to Unicode handling. Never include private data in examples.
+Issues and pull requests are welcome. Include a reproducible example and tests for behavior changes, especially changes to Unicode handling. Never include private data in examples.
 
 ## License
 
-Proposed MIT license for review by the project owner before public release. The package remains marked private to prevent accidental npm publication until the owner chooses to release it.
+Licensed under the [MIT License](LICENSE). The package remains marked private in package.json to prevent accidental publication to the npm registry. It can still be used from the source repository.
